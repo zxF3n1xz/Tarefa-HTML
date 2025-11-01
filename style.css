@@ -1,0 +1,108 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+/* Centralizar conteúdo da página */
+body {
+  background-color: gainsboro;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+/* Container principal */
+main {
+  text-align: center;
+  background-color: white;
+  padding: 30px 60px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* Formulário */
+form {
+  align-items: center;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 250px;
+  margin: 20px auto;
+}
+
+/* Inputs e botões */
+input, button {
+  padding: 10px;
+  font-size: 16px;
+}
+
+input {
+  width: 250px;
+}
+
+button {
+  width: 150px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+/* Lista de cadastros */
+#listaCadastro {
+  list-style: none;        /* tira as bolinhas pretas */
+  padding: 0;
+  margin-top: 20px;
+}
+
+/* Cada item da lista */
+#listaCadastro li {
+  background-color: #f8f9fa;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 15px;
+  margin-bottom: 10px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;     /* ← centraliza tudo dentro da li */
+  justify-content: center; /* ← garante centralização vertical */
+  text-align: center;      /* ← centraliza o texto */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Nome e e-mail */
+#listaCadastro li p {
+  margin: 2px 0;
+  word-break: break-all; /* evita texto quebrar o layout */
+}
+
+/* Botão "X" dentro da li */
+#listaCadastro li button {
+  margin-top: 10px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 6px 16px;
+  cursor: pointer;
+  transition: 0.3s;
+
+  display: block;
+  margin-left: auto;
+  margin-right: auto;  /* ← centraliza horizontalmente */
+}
+
+#listaCadastro li button:hover {
+  background-color: #0056b3;
+}
